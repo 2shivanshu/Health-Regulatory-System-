@@ -2,7 +2,7 @@
 
 A comprehensive AI-powered health monitoring and hospital management platform built with the MERN stack. Designed for **Patients**, **Doctors**, and **Hospital Admins** — featuring real-time communication, AI diagnostics, and complete patient health tracking from A to Z.
 
-> 🎓 **Capstone Project** — Built using the APE Model (Analyze → Plan → Execute)
+> 🎓 ** Project** — Built using the APE Model (Analyze → Plan → Execute)
 
 ![MERN Stack](https://img.shields.io/badge/Stack-MERN-green) ![AI Powered](https://img.shields.io/badge/AI-OpenAI%20GPT--4-blue) ![Real-time](https://img.shields.io/badge/Real--time-Socket.io-yellow) ![Payments](https://img.shields.io/badge/Payments-Razorpay-orange)
 
